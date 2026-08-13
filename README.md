@@ -63,8 +63,7 @@ I enjoy learning new technologies, solving problems, and improving my skills eve
 
 ## 📊 GitHub Stats
 
-![Ebisa's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ebisa-Mitiku&show_icons=true&theme=tokyonight)
-
+[![Ebisa's GitHub Stats](https://github-stats-extended.vercel.app/api?username=Ebisa-Mitiku&show_icons=true&theme=tokyonight)](https://github.com/Ebisa-Mitiku)
 ---
 
 ## 🔥 GitHub Streak
@@ -75,21 +74,12 @@ I enjoy learning new technologies, solving problems, and improving my skills eve
 
 ## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Ebisa-Mitiku&layout=compact&theme=tokyonight)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Ebisa-Mitiku&layout=compact&theme=tokyonight)
 
 ---
-
-## 📈 Contribution Graph
-
-[![Ebisa's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Ebisa-Mitiku&theme=tokyo-night)](https://github.com/Ebisa-Mitiku)
-
----
-
 ## 🏆 GitHub Trophies
 
 ![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Ebisa-Mitiku&theme=tokyonight&no-frame=true&margin-w=10)
-
----
 
 ## 📫 Connect With Me
 
