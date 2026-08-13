@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Ebisa 👋
 
-<!--
-**Ebisa-Mitiku/Ebisa-Mitiku** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Software Developer | 🎓 Software Engineering Student
 
-Here are some ideas to get you started:
+I'm passionate about programming, software development, and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Skills
+
+- C++
+- Java
+- Python
+- JavaScript
+- SQL
+- Git & GitHub
+- Linux
+
+## 📚 Currently Learning
+
+- Web Development
+- Backend Development
+- Database Systems
+- Flutter
+
+## 🎯 Goals
+
+- Build useful software projects
+- Improve my problem-solving skills
+- Become a better software developer
+- Contribute to open-source projects
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Ebisa-Mitiku&show_icons=true)
+
+## 🔥 My Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Ebisa-Mitiku)
+
+---
+
+⭐ Thanks for visiting my profile!
